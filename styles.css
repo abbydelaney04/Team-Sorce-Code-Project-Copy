@@ -1,0 +1,145 @@
+/* General Page Styling */
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom right, #e6edf5, #d8e1ec);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+/* Login Container */
+
+.login-container {
+  background: white;
+  padding: 40px;
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.10);
+  text-align: center;
+}
+
+
+/* Logo */
+
+.logo {
+  width: 280px;
+  height: auto;
+  margin: 0 auto 18px;
+  display: block;
+}
+
+
+/* Title */
+
+h1 {
+  margin: 0 0 10px;
+  color: rgb(28, 40, 100);
+  font-family: "Boska", serif;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1.05;
+}
+
+
+.subtitle {
+  color: #6b7280;
+  margin: 0 0 26px;
+}
+
+
+/* Form Labels */
+
+label {
+  display: block;
+  text-align: left;
+  margin: 16px 0 8px;
+  font-weight: 600;
+  color: #374151;
+}
+
+
+/* Inputs */
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #1d3771;
+  box-shadow: 0 0 0 3px rgba(29, 55, 113, 0.15);
+}
+
+
+/* Button */
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background-color: #1d3771;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: #07164a;
+}
+
+
+/* Helper Text */
+
+.access-text {
+  margin-top: 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.signup-text {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.signup-text a {
+  color: #1d3771;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* Error UI */
+
+.error-message {
+  color: #d32f2f;
+  font-size: 13px;
+  margin: 8px 0 0;
+  text-align: left;
+  display: none;
+}
+
+.input-error {
+  border: 1px solid #d32f2f !important;
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.10);
+}

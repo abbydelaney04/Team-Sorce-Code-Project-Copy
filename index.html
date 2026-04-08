@@ -1,0 +1,69 @@
+<!DOCTYPE html> <!-- Declares Document type for the browser -->
+<html lang="en"> <!-- Declares language type for the browser -->
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Panther Cloud Operations Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Body font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Header font from Fontshare -->
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&display=swap" rel="stylesheet">
+
+  <!-- Css stylesheet containing layout, colors, and UI styling -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="login-container">
+    <img src="logo.png" class="logo" alt="Team Source Code Logo" />
+
+    <h1>Panther Cloud Operations Portal</h1>
+    <p class="subtitle">Sign in to continue</p>
+
+    <form id="loginForm" novalidate>
+
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Enter your username"
+        autocomplete="username"
+        required
+      />
+      <p class="error-message" id="usernameError"></p>
+
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter your password"
+        autocomplete="current-password"
+        required
+      />
+      <p class="error-message" id="passwordError"></p>
+
+      <button type="submit">Sign In</button>
+
+      <p class="access-text">
+        Access is restricted to authorized Panther Cloud Air personnel.
+      </p>
+
+      <p class="signup-text">
+        Need access?
+        <a href="#" id="requestAccessLink">Contact your administrator.</a>
+      </p>
+
+    </form>
+  </div>
+
+  <!-- Javascript file -->
+  <script src="app.js"></script>
+
+</body>
+</html>

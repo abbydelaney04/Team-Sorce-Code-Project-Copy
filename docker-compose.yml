@@ -1,0 +1,28 @@
+services:
+  mariadb:
+    image: mariadb:11
+    container_name: group-mariadb
+    environment:
+      MARIADB_ROOT_PASSWORD: rootpass123
+      MARIADB_DATABASE: teamdb
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: group-phpmyadmin
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: mariadb
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: rootpass123
+    depends_on:
+      - mariadb
+
+volumes:
+  mariadb_data:
+

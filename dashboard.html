@@ -1,0 +1,87 @@
+<!DOCTYPE html> <!-- Declares document type for the browser -->
+<html lang="en"> <!-- Declares language type for the browser -->
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Panther Cloud Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Body font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Header font from Fontshare -->
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&display=swap" rel="stylesheet">
+
+  <!-- CSS stylesheet containing layout, colors, and UI styling -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="dashboard-body">
+  <!-- Dashboard header area -->
+  <header class="dashboard-header">
+    <div>
+      <h1>Panther Cloud Operations Dashboard</h1>
+      <p class="dashboard-subtitle">Airline operations overview</p>
+    </div>
+
+    <!-- Simple logout link back to login page -->
+    <a href="index.html" class="logout-link">Log Out</a>
+  </header>
+
+  <!-- Main dashboard content -->
+  <main class="dashboard-main">
+    <!-- Welcome card -->
+    <section class="dashboard-card">
+      <h2>Welcome</h2>
+      <p>
+        This dashboard provides a high-level overview of current Panther Cloud Air operations.
+      </p>
+    </section>
+
+    <!-- Stats summary section -->
+    <section class="stats-grid">
+      <div class="dashboard-card">
+        <h3>Active Flights</h3>
+        <p class="stat-number">18</p>
+      </div>
+
+      <div class="dashboard-card">
+        <h3>Available Aircraft</h3>
+        <p class="stat-number">9</p>
+      </div>
+
+      <div class="dashboard-card">
+        <h3>Delayed Routes</h3>
+        <p class="stat-number">3</p>
+      </div>
+
+      <div class="dashboard-card">
+        <h3>Open Gates</h3>
+        <p class="stat-number">12</p>
+      </div>
+    </section>
+
+    <!-- Lower dashboard content row -->
+    <section class="dashboard-row">
+      <div class="dashboard-card">
+        <h3>System Notices</h3>
+        <ul>
+          <li>Weather advisory active for northeast routes</li>
+          <li>Maintenance check scheduled for aircraft A320-204</li>
+          <li>Gate reassignment completed for ATL departures</li>
+        </ul>
+      </div>
+
+      <div class="dashboard-card">
+        <h3>Quick Actions</h3>
+        <ul>
+          <li>View Flight Schedule</li>
+          <li>Review Aircraft Status</li>
+          <li>Check Route Performance</li>
+          <li>Open Operations Report</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
